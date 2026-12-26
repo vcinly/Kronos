@@ -1,0 +1,45 @@
+{
+  "data_root": "/content/drive/MyDrive/AI_DATA",
+  "run_root": "/content/drive/MyDrive/AI_DATA/Shi-Kronos-directional-multitimeframe-v1/run-v1",
+  "initial_tokenizer_checkpoint": "/content/drive/MyDrive/AI_DATA/Shi-Binance-Spot-1m-training-v1/from-scratch-v1-20261226/model-output/tokenizer/best.pt",
+  "initial_predictor_checkpoint": "/content/drive/MyDrive/AI_DATA/Shi-Binance-Spot-1m-training-v1/from-scratch-v1-20261226/model-output/predictor/best.pt",
+  "split": {
+    "train_lower_utc": "2020-01-01T00:00:00Z",
+    "train_upper_utc_exclusive": "2025-01-01T00:00:00Z",
+    "validation_lower_utc": "2025-01-01T00:00:00Z",
+    "validation_upper_utc_exclusive": "2026-01-01T00:00:00Z",
+    "test_lower_utc": "2026-01-01T00:00:00Z",
+    "test_upper_utc_exclusive": "2026-12-21T00:00:00Z"
+  },
+  "train_sample_count": 32000,
+  "validation_sample_count": 6400,
+  "test_sample_count": 9600,
+  "context": 512,
+  "coarse_bits": 10,
+  "fine_bits": 10,
+  "seed": 20261227,
+  "sampling_oversample": 1.7,
+  "epochs": 10,
+  "batch_size": 16,
+  "tokenize_batch_size": 24,
+  "learning_rate": 0.00005,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "dropout": 0.1,
+  "direction_loss_weight": 5.0,
+  "mixed_precision": true,
+  "checkpoint_every_steps": 500,
+  "log_every_steps": 100,
+  "models": {
+    "baseline": {
+      "layers": 4,
+      "width": 256,
+      "heads": 4
+    },
+    "expanded": {
+      "layers": 6,
+      "width": 384,
+      "heads": 6
+    }
+  }
+}
